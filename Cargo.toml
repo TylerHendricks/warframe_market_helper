@@ -1,0 +1,18 @@
+[package]
+name = "warframe_market_helper"
+version = "0.1.0"
+edition = "2024"
+description = "An application that enables browsing the Warframe Market by category."
+readme = "README.md"
+repository = "https://github.com/TylerHendricks/warframe_market_helper"
+license = "MIT"
+keywords = ["warframe", "market", "helper"]
+
+[features]
+console = []
+
+[dependencies]
+clipboard-rs = "0.3.0"
+iced = { version = "0.13.1", features = ["tokio", "svg",] }
+tokio-utils = "0.1.2"
+warframe_market = "0.4.0"
